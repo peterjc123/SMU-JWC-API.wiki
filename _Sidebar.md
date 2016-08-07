@@ -1,4 +1,4 @@
-- [Welcome to the 校园API](1fc8df66-d71b-4304-8bb6-f3955a4a5c8c)
+- [Welcome to the SMU-JWC-API](1fc8df66-d71b-4304-8bb6-f3955a4a5c8c)
 - [Version History](53a4e34f-68d3-42cd-94c0-5d185168c122)
   - [Version 1.0.0.0](dfc909fd-7653-4c62-9cb2-b30bfcc29180)
 - [ScoreQuery.Comparers Namespace](6d66dca8-f1af-5f7b-c3ec-510e0855b256)
